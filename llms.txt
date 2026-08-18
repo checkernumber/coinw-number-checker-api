@@ -1,0 +1,24 @@
+# CheckNumber CoinW Number Checker API
+> Official integration context generated from the checked API expansion manifest.
+
+## Canonical resources
+- [coinW](https://docs.checknumber.ai/coinw-bulk-number-checker)
+- [coinw_email](https://docs.checknumber.ai/coinw-email-checker)
+
+## Contract facts
+- API base URL: https://api.checknumber.ai
+- Authentication: `X-API-Key` request header
+- API key environment variable: `CHECKNUMBER_API_KEY`
+- Processing mode: async_bulk
+- Current prices are not embedded; use the official pricing page.
+
+## Products
+- `coinW`: Number Checker · input `phone` · fields: number, activated
+- `coinw_email`: Email Checker · input `email` · fields: email, activated
+
+## Safety
+- Process only identifiers you are authorized to verify.
+- Do not expose API keys in browser code or commit secrets.
+- An undetermined result is not a confirmed negative.
+
+Last reviewed: 2026-08-18.
